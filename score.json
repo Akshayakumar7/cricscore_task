@@ -1,0 +1,97 @@
+{
+    "match": {
+      "teams": ["India", "Australia"],
+      "venue": "Wankhede Stadium, Mumbai",
+      "date": "2025-09-24",
+      "toss": {
+        "winner": "Australia",
+        "decision": "bowl"
+      },
+      "result": {
+        "winner": "Australia",
+        "margin": "4 wickets"
+      },
+      "innings": [
+        {
+          "team": "India",
+          "runs": 250,
+          "wickets": 8,
+          "overs": 50,
+          "extras": {
+            "byes": 2,
+            "legByes": 5,
+            "wides": 6,
+            "noBalls": 1,
+            "penalty": 0,
+            "total": 14
+          },
+          "batting": [
+            { "name": "Rohit Sharma", "runs": 75, "balls": 60, "fours": 8, "sixes": 2, "status": "c Smith b Starc" },
+            { "name": "Shubman Gill", "runs": 30, "balls": 40, "fours": 3, "sixes": 0, "status": "run out (Labuschagne)" },
+            { "name": "Virat Kohli", "runs": 45, "balls": 55, "fours": 4, "sixes": 0, "status": "b Cummins" },
+            { "name": "Shreyas Iyer", "runs": 20, "balls": 35, "fours": 2, "sixes": 0, "status": "lbw Zampa" },
+            { "name": "KL Rahul (wk)", "runs": 35, "balls": 50, "fours": 3, "sixes": 1, "status": "c Carey b Hazlewood" },
+            { "name": "Hardik Pandya", "runs": 18, "balls": 25, "fours": 1, "sixes": 0, "status": "b Starc" },
+            { "name": "Ravindra Jadeja", "runs": 12, "balls": 15, "fours": 1, "sixes": 0, "status": "c Green b Cummins" },
+            { "name": "Jasprit Bumrah", "runs": 5, "balls": 10, "fours": 0, "sixes": 0, "status": "not out" },
+            { "name": "Mohammed Shami", "runs": 2, "balls": 5, "fours": 0, "sixes": 0, "status": "not out" }
+          ],
+          "bowling": [
+            { "name": "Starc", "overs": 10, "maidens": 1, "runs": 45, "wickets": 3, "wides": 2, "noBalls": 0 },
+            { "name": "Cummins", "overs": 10, "maidens": 0, "runs": 50, "wickets": 2, "wides": 1, "noBalls": 0 },
+            { "name": "Hazlewood", "overs": 10, "maidens": 0, "runs": 40, "wickets": 1, "wides": 2, "noBalls": 0 },
+            { "name": "Zampa", "overs": 10, "maidens": 0, "runs": 55, "wickets": 1, "wides": 1, "noBalls": 1 },
+            { "name": "Green", "overs": 10, "maidens": 0, "runs": 50, "wickets": 1, "wides": 0, "noBalls": 0 }
+          ],
+          "fallOfWickets": [
+            { "wicket": 1, "score": "60/1", "over": "10.4", "batsman": "Shubman Gill" },
+            { "wicket": 2, "score": "120/2", "over": "22.1", "batsman": "Rohit Sharma" },
+            { "wicket": 3, "score": "150/3", "over": "30.5", "batsman": "Virat Kohli" },
+            { "wicket": 4, "score": "175/4", "over": "35.2", "batsman": "Shreyas Iyer" },
+            { "wicket": 5, "score": "210/5", "over": "42.3", "batsman": "KL Rahul" },
+            { "wicket": 6, "score": "225/6", "over": "45.1", "batsman": "Hardik Pandya" },
+            { "wicket": 7, "score": "240/7", "over": "47.4", "batsman": "Ravindra Jadeja" },
+            { "wicket": 8, "score": "245/8", "over": "49.0", "batsman": "Unknown" }
+          ]
+        },
+        {
+          "team": "Australia",
+          "runs": 251,
+          "wickets": 6,
+          "overs": 48.2,
+          "extras": {
+            "byes": 1,
+            "legByes": 3,
+            "wides": 4,
+            "noBalls": 0,
+            "penalty": 0,
+            "total": 8
+          },
+          "batting": [
+            { "name": "David Warner", "runs": 90, "balls": 80, "fours": 10, "sixes": 1, "status": "not out" },
+            { "name": "Travis Head", "runs": 15, "balls": 25, "fours": 2, "sixes": 0, "status": "c Rahul b Shami" },
+            { "name": "Steve Smith", "runs": 60, "balls": 70, "fours": 5, "sixes": 1, "status": "c Rahul b Bumrah" },
+            { "name": "Labuschagne", "runs": 20, "balls": 30, "fours": 2, "sixes": 0, "status": "b Jadeja" },
+            { "name": "Glenn Maxwell", "runs": 30, "balls": 20, "fours": 3, "sixes": 1, "status": "c Kohli b Bumrah" },
+            { "name": "Cameron Green", "runs": 10, "balls": 15, "fours": 1, "sixes": 0, "status": "lbw Kuldeep" },
+            { "name": "Alex Carey (wk)", "runs": 8, "balls": 12, "fours": 0, "sixes": 0, "status": "c Rohit b Shami" }
+          ],
+          "bowling": [
+            { "name": "Bumrah", "overs": 10, "maidens": 2, "runs": 40, "wickets": 2, "wides": 1, "noBalls": 0 },
+            { "name": "Shami", "overs": 10, "maidens": 1, "runs": 45, "wickets": 2, "wides": 1, "noBalls": 0 },
+            { "name": "Jadeja", "overs": 10, "maidens": 0, "runs": 50, "wickets": 1, "wides": 0, "noBalls": 0 },
+            { "name": "Kuldeep Yadav", "overs": 9, "maidens": 0, "runs": 55, "wickets": 1, "wides": 1, "noBalls": 0 },
+            { "name": "Hardik Pandya", "overs": 9.2, "maidens": 0, "runs": 60, "wickets": 0, "wides": 1, "noBalls": 0 }
+          ],
+          "fallOfWickets": [
+            { "wicket": 1, "score": "35/1", "over": "6.2", "batsman": "Travis Head" },
+            { "wicket": 2, "score": "120/2", "over": "23.5", "batsman": "Steve Smith" },
+            { "wicket": 3, "score": "160/3", "over": "31.1", "batsman": "Labuschagne" },
+            { "wicket": 4, "score": "200/4", "over": "38.4", "batsman": "Glenn Maxwell" },
+            { "wicket": 5, "score": "225/5", "over": "43.0", "batsman": "Cameron Green" },
+            { "wicket": 6, "score": "240/6", "over": "46.5", "batsman": "Alex Carey" }
+          ]
+        }
+      ]
+    }
+  }
